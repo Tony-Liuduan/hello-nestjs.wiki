@@ -1,4 +1,3 @@
-# TypeORM
 
 > https://typeorm.biunav.com/zh/#%E8%B4%A1%E7%8C%AE
 
